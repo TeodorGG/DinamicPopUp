@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.tudordeviza.notificationsdk.notification-sdk-release-47:/anim/notif_slide_out.xml",
+        "source": "com.tudordeviza.notificationsdk.notification-sdk-main-48:/anim/notif_slide_out.xml"
+    },
+    {
+        "merged": "com.tudordeviza.notificationsdk.notification-sdk-release-47:/anim/notif_slide_in.xml",
+        "source": "com.tudordeviza.notificationsdk.notification-sdk-main-48:/anim/notif_slide_in.xml"
+    }
+]

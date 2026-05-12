@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.13.2" type="partial_results">
+    <map id="UnusedResources">
+        <entry
+            name="model"
+            string="anim[notif_slide_in(U),notif_slide_out(U)],style[NotifSDKSlideTop(U)];2^0^1;;;"/>
+    </map>
+
+</incidents>

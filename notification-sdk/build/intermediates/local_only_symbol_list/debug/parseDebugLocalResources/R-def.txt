@@ -1,0 +1,5 @@
+R_DEF: Internal format may change without notice
+local
+anim notif_slide_in
+anim notif_slide_out
+style NotifSDKSlideTop

@@ -1,0 +1,4 @@
+com.tudordeviza.notificationsdk
+anim notif_slide_in
+anim notif_slide_out
+style NotifSDKSlideTop
